@@ -12,7 +12,7 @@ class CategoryController extends Controller
         // Eloquent ORM: ambil data kategori, 5 data per halaman
         $data_kategori = CategoryProduct::paginate(5);
  
-        return view('pages.category.show', [
+        return view('pages.Category.show', [
             'kategori' => $data_kategori,
         ]);
     }
