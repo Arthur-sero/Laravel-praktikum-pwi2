@@ -1,5 +1,4 @@
 @extends('layouts.master')
-
 @section('content')
 <h1>Detail Produk</h1>
 <hr>
